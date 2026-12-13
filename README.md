@@ -270,3 +270,29 @@ https://github.com/cpjost
 Este projeto possui fins educacionais e de pesquisa quantitativa.
 
 Não constitui recomendação financeira.
+---
+
+# Demo x Backtest (Atlas)
+
+Compara cada robô rodando em conta demo com o backtest dele, trade a trade.
+
+```text
+AtlasMonitor (MT5) → account_<login>_deals.csv
+        ↓
+src/loaders/mt5_deals_loader.py   (deals → trades fechados, derrapagem contra o preço pedido)
+        ↓
+src/engines/demo_engine.py        (pareamento com o backtest, custo por trade, faixa esperada, regras de desligamento)
+        ↓
+outputs/DEMO/relatorio_demo.md · resumo_robos.csv · trades_pareados.csv
+```
+
+- **Configuração:** `config/demo_robots.json` (magic, conta, backtest em `robots/`, risco de 1R, tempo gráfico, regras de desligamento).
+- **Backtests:** gerados por `tools/atlas_to_lab.py --sem-dados` a partir das exportações do StrategyQuant X.
+- **Uso:** `python src/engines/demo_engine.py`
+
+O que ele mede:
+1. **Pareamento:** quantos trades do backtest apareceram na demo e quantos trades a demo fez a mais.
+2. **Custo por trade:** R do backtest menos R da demo nos trades pareados.
+3. **Derrapagem direta:** preço executado contra o preço pedido (ordem stop e stop loss).
+4. **Faixa esperada:** resultado da demo contra o sorteio de trades do backtest (5% a 95%).
+5. **Regras de desligamento** congeladas de cada robô.

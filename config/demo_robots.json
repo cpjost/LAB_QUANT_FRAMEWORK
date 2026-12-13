@@ -1,0 +1,356 @@
+{
+ "pasta_deals": "C:/Users/carlo/AtlasQuant/atlas-painel-repo/data",
+ "robos": [
+  {
+   "id": "CESTA26_01",
+   "grupo": "Ouro F03",
+   "conta": "52816571",
+   "magic": 26001,
+   "backtest": "ATLAS_CESTA26_01_F03_s0p5_N97_SL0p75_TS3_M15",
+   "risco": 50,
+   "tf_min": 15,
+   "contrato": 100,
+   "custo_1x": {
+    "spread": 0.12,
+    "slippage": 0.2,
+    "comissao_lote": 7.0,
+    "nota": "criterio congelado 04/12/2026, GUIA_DEMO_CESTA_2026.md"
+   },
+   "desligar": {
+    "regra": "criterio de custo da cesta: decisao so com 150 trades pareados ou 31/03/2027"
+   }
+  },
+  {
+   "id": "CESTA26_02",
+   "grupo": "Ouro F03",
+   "conta": "52816571",
+   "magic": 26002,
+   "backtest": "ATLAS_CESTA26_02_F03_s2_N194_SL1_TS3_M30",
+   "risco": 50,
+   "tf_min": 30,
+   "contrato": 100,
+   "custo_1x": {
+    "spread": 0.12,
+    "slippage": 0.2,
+    "comissao_lote": 7.0,
+    "nota": "criterio congelado 04/12/2026, GUIA_DEMO_CESTA_2026.md"
+   },
+   "desligar": {
+    "regra": "criterio de custo da cesta: decisao so com 150 trades pareados ou 31/03/2027"
+   }
+  },
+  {
+   "id": "CESTA26_03",
+   "grupo": "Ouro F03",
+   "conta": "52816571",
+   "magic": 26003,
+   "backtest": "ATLAS_CESTA26_03_F03_s1_N97_SL0p75_TS3_M15",
+   "risco": 50,
+   "tf_min": 15,
+   "contrato": 100,
+   "custo_1x": {
+    "spread": 0.12,
+    "slippage": 0.2,
+    "comissao_lote": 7.0,
+    "nota": "criterio congelado 04/12/2026, GUIA_DEMO_CESTA_2026.md"
+   },
+   "desligar": {
+    "regra": "criterio de custo da cesta: decisao so com 150 trades pareados ou 31/03/2027"
+   }
+  },
+  {
+   "id": "CESTA26_04",
+   "grupo": "Ouro Jost1",
+   "conta": "52816571",
+   "magic": 26004,
+   "backtest": "ATLAS_CESTA26_04_J_BP197_BD2p1_SL2p4_PT3_M15",
+   "risco": 50,
+   "tf_min": 15,
+   "contrato": 100,
+   "custo_1x": {
+    "spread": 0.12,
+    "slippage": 0.2,
+    "comissao_lote": 7.0,
+    "nota": "criterio congelado 04/12/2026, GUIA_DEMO_CESTA_2026.md"
+   },
+   "desligar": {
+    "regra": "criterio de custo da cesta: decisao so com 150 trades pareados ou 31/03/2027"
+   }
+  },
+  {
+   "id": "CESTA26_05",
+   "grupo": "Ouro F03",
+   "conta": "52816571",
+   "magic": 26005,
+   "backtest": "ATLAS_CESTA26_05_F03_s0p5_N194_SL0p75_TS3_M30",
+   "risco": 50,
+   "tf_min": 30,
+   "contrato": 100,
+   "custo_1x": {
+    "spread": 0.12,
+    "slippage": 0.2,
+    "comissao_lote": 7.0,
+    "nota": "criterio congelado 04/12/2026, GUIA_DEMO_CESTA_2026.md"
+   },
+   "desligar": {
+    "regra": "criterio de custo da cesta: decisao so com 150 trades pareados ou 31/03/2027"
+   }
+  },
+  {
+   "id": "CESTA26_06",
+   "grupo": "Ouro Jost1",
+   "conta": "52816571",
+   "magic": 26006,
+   "backtest": "ATLAS_CESTA26_06_J_BP100_BD2p5_SL1p8_PT2p2_M15",
+   "risco": 50,
+   "tf_min": 15,
+   "contrato": 100,
+   "custo_1x": {
+    "spread": 0.12,
+    "slippage": 0.2,
+    "comissao_lote": 7.0,
+    "nota": "criterio congelado 04/12/2026, GUIA_DEMO_CESTA_2026.md"
+   },
+   "desligar": {
+    "regra": "criterio de custo da cesta: decisao so com 150 trades pareados ou 31/03/2027"
+   }
+  },
+  {
+   "id": "CESTA26_07",
+   "grupo": "Ouro Jost1",
+   "conta": "52816571",
+   "magic": 26007,
+   "backtest": "ATLAS_CESTA26_07_J_BP100_BD2p1_SL2p4_PT2p2_M15",
+   "risco": 50,
+   "tf_min": 15,
+   "contrato": 100,
+   "custo_1x": {
+    "spread": 0.12,
+    "slippage": 0.2,
+    "comissao_lote": 7.0,
+    "nota": "criterio congelado 04/12/2026, GUIA_DEMO_CESTA_2026.md"
+   },
+   "desligar": {
+    "regra": "criterio de custo da cesta: decisao so com 150 trades pareados ou 31/03/2027"
+   }
+  },
+  {
+   "id": "CESTA26_08",
+   "grupo": "Ouro Jost1",
+   "conta": "52816571",
+   "magic": 26008,
+   "backtest": "ATLAS_CESTA26_08_J_BP197_BD1p8_SL2p4_PT3_M15",
+   "risco": 50,
+   "tf_min": 15,
+   "contrato": 100,
+   "custo_1x": {
+    "spread": 0.12,
+    "slippage": 0.2,
+    "comissao_lote": 7.0,
+    "nota": "criterio congelado 04/12/2026, GUIA_DEMO_CESTA_2026.md"
+   },
+   "desligar": {
+    "regra": "criterio de custo da cesta: decisao so com 150 trades pareados ou 31/03/2027"
+   }
+  },
+  {
+   "id": "US1_64291",
+   "grupo": "US100 rompimento",
+   "conta": "",
+   "magic": 52001,
+   "backtest": "ATLAS_US1_64291_52001",
+   "risco": 50,
+   "tf_min": 60,
+   "contrato": 1,
+   "desligar": {
+    "queda_max_R": 10,
+    "piso_60_trades_R": -4.5,
+    "custo_max_bp": 2.0,
+    "nota": "GUIA_CARTEIRA_DEMO.md 13/12/2026"
+   }
+  },
+  {
+   "id": "US1_21762",
+   "grupo": "US100 rompimento",
+   "conta": "",
+   "magic": 52002,
+   "backtest": "ATLAS_US1_21762_52002",
+   "risco": 50,
+   "tf_min": 60,
+   "contrato": 1,
+   "desligar": {
+    "queda_max_R": 16,
+    "piso_60_trades_R": -8.1,
+    "custo_max_bp": 2.0,
+    "nota": "GUIA_CARTEIRA_DEMO.md 13/12/2026"
+   }
+  },
+  {
+   "id": "US1_61389",
+   "grupo": "US100 rompimento",
+   "conta": "",
+   "magic": 52003,
+   "backtest": "ATLAS_US1_61389_52003",
+   "risco": 50,
+   "tf_min": 60,
+   "contrato": 1,
+   "desligar": {
+    "queda_max_R": 23,
+    "piso_60_trades_R": -11.4,
+    "custo_max_bp": 2.0,
+    "nota": "GUIA_CARTEIRA_DEMO.md 13/12/2026"
+   }
+  },
+  {
+   "id": "US1_45351",
+   "grupo": "US100 rompimento",
+   "conta": "",
+   "magic": 52004,
+   "backtest": "ATLAS_US1_45351_52004",
+   "risco": 50,
+   "tf_min": 60,
+   "contrato": 1,
+   "desligar": {
+    "queda_max_R": 11,
+    "piso_60_trades_R": -3.9,
+    "custo_max_bp": 2.0,
+    "nota": "GUIA_CARTEIRA_DEMO.md 13/12/2026"
+   }
+  },
+  {
+   "id": "US1_46848",
+   "grupo": "US100 rompimento",
+   "conta": "",
+   "magic": 52005,
+   "backtest": "ATLAS_US1_46848_52005",
+   "risco": 50,
+   "tf_min": 60,
+   "contrato": 1,
+   "desligar": {
+    "queda_max_R": 10,
+    "piso_60_trades_R": -4.5,
+    "custo_max_bp": 2.0,
+    "nota": "GUIA_CARTEIRA_DEMO.md 13/12/2026"
+   }
+  },
+  {
+   "id": "US1_35067",
+   "grupo": "US100 rompimento",
+   "conta": "",
+   "magic": 52006,
+   "backtest": "ATLAS_US1_35067_52006",
+   "risco": 50,
+   "tf_min": 60,
+   "contrato": 1,
+   "desligar": {
+    "queda_max_R": 20,
+    "piso_60_trades_R": -8.8,
+    "custo_max_bp": 2.0,
+    "nota": "GUIA_CARTEIRA_DEMO.md 13/12/2026"
+   }
+  },
+  {
+   "id": "RUIDO_51001",
+   "grupo": "US100 ruido",
+   "conta": "",
+   "magic": 51001,
+   "backtest": "ATLAS_US100_RUIDO_51001",
+   "risco": 50,
+   "tf_min": 5,
+   "contrato": 1,
+   "desligar": {
+    "queda_max_R": 10,
+    "custo_max_bp": 2.0,
+    "nota": "GUIA_US100_DEMO.md: queda 10 sigmas; avaliacao 120 trades ou 31/07/2027"
+   }
+  },
+  {
+   "id": "W1",
+   "grupo": "WIN",
+   "conta": "519093168",
+   "magic": 41001,
+   "backtest": "ATLAS_WIN_W1",
+   "risco": 73.0,
+   "tf_min": 60,
+   "contrato": 0.2,
+   "nota": "R do backtest = mediana da perda (R$ por contrato); demo convertida pela mesma escala"
+  },
+  {
+   "id": "W2",
+   "grupo": "WIN",
+   "conta": "519093168",
+   "magic": 41002,
+   "backtest": "ATLAS_WIN_W2",
+   "risco": 39.0,
+   "tf_min": 60,
+   "contrato": 0.2,
+   "nota": "R do backtest = mediana da perda (R$ por contrato); demo convertida pela mesma escala"
+  },
+  {
+   "id": "W3",
+   "grupo": "WIN",
+   "conta": "519093168",
+   "magic": 41003,
+   "backtest": "ATLAS_WIN_W3",
+   "risco": 68.5,
+   "tf_min": 60,
+   "contrato": 0.2,
+   "nota": "R do backtest = mediana da perda (R$ por contrato); demo convertida pela mesma escala"
+  },
+  {
+   "id": "W4",
+   "grupo": "WIN",
+   "conta": "519093168",
+   "magic": 41004,
+   "backtest": "ATLAS_WIN_W4",
+   "risco": 97.5,
+   "tf_min": 60,
+   "contrato": 0.2,
+   "nota": "R do backtest = mediana da perda (R$ por contrato); demo convertida pela mesma escala"
+  },
+  {
+   "id": "W5",
+   "grupo": "WIN",
+   "conta": "519093168",
+   "magic": 41005,
+   "backtest": "ATLAS_WIN_W5",
+   "risco": 70.0,
+   "tf_min": 60,
+   "contrato": 0.2,
+   "nota": "R do backtest = mediana da perda (R$ por contrato); demo convertida pela mesma escala"
+  },
+  {
+   "id": "W6",
+   "grupo": "WIN",
+   "conta": "519093168",
+   "magic": 41006,
+   "backtest": "ATLAS_WIN_W6",
+   "risco": 67.0,
+   "tf_min": 60,
+   "contrato": 0.2,
+   "nota": "R do backtest = mediana da perda (R$ por contrato); demo convertida pela mesma escala"
+  },
+  {
+   "id": "W7",
+   "grupo": "WIN",
+   "conta": "519093168",
+   "magic": 41007,
+   "backtest": "ATLAS_WIN_W7",
+   "risco": 87.0,
+   "tf_min": 60,
+   "contrato": 0.2,
+   "nota": "R do backtest = mediana da perda (R$ por contrato); demo convertida pela mesma escala"
+  },
+  {
+   "id": "W8",
+   "grupo": "WIN",
+   "conta": "519093168",
+   "magic": 41008,
+   "backtest": "ATLAS_WIN_W8",
+   "risco": 54.5,
+   "tf_min": 60,
+   "contrato": 0.2,
+   "nota": "R do backtest = mediana da perda (R$ por contrato); demo convertida pela mesma escala"
+  }
+ ]
+}
