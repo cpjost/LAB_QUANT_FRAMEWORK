@@ -50,7 +50,14 @@ def rodar_regime(market_file=DEFAULT_MARKET_FILE, market_name=DEFAULT_MARKET_NAM
     print("\nMAPEAMENTO:")
     print(cols)
 
-    df["datetime"] = pd.to_datetime(df[cols["data"]], dayfirst=True, errors="coerce")
+    # FIX (Atlas, 13/12/2026): a coluna "Hora" era ignorada e todos os candles do dia
+    # ficavam com o mesmo horario (00:00). O cruzamento com os trades usava entao um
+    # candle qualquer do mesmo dia, inclusive do futuro (vies de olhar a frente).
+    hora_col = next((c for c in df.columns if c.strip().lower() == "hora"), None)
+    if hora_col:
+        df["datetime"] = pd.to_datetime(df[cols["data"]].astype(str) + " " + df[hora_col].astype(str), dayfirst=True, errors="coerce")
+    else:
+        df["datetime"] = pd.to_datetime(df[cols["data"]], dayfirst=True, errors="coerce")
     df["open"] = df[cols["open"]].apply(br_to_float)
     df["high"] = df[cols["high"]].apply(br_to_float)
     df["low"] = df[cols["low"]].apply(br_to_float)
